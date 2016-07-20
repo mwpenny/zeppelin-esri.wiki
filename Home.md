@@ -16,6 +16,7 @@ Execute a query in a paragraph and select the map pin from the chart type select
 Set the longitude/latitude (and optionally, pin info) columns, then interact with the map.
 
 ### Screenshot
+[[screenshot.png]]
 
 
 ### Questions:
