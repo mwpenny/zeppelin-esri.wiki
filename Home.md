@@ -8,8 +8,7 @@ The angular-esri-map module is used, which is released under the Apache 2.0 lice
 Feature
 
 ### What is the Jira issue?
-* Open an issue on Jira https://issues.apache.org/jira/browse/ZEPPELIN/
-* Put link here, and add [ZEPPELIN-*Jira number*] in PR title, eg. [ZEPPELIN-533]
+[ZEPPELIN-1220](https://issues.apache.org/jira/browse/ZEPPELIN-1220)
 
 ### How should this be tested?
 Execute a query in a paragraph and select the map pin from the chart type selector.
