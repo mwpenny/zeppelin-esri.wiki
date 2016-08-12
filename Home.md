@@ -19,6 +19,6 @@ Set the longitude/latitude (and optionally, pin info) columns, then interact wit
 
 
 ### Questions:
-* Does the licenses files need update? __no__
+* Does the licenses files need update? __yes__. For angular-esri-map.
 * Is there breaking changes for older versions? __no__
 * Does this needs documentation? __potentially.__ This feature follows the same layout as the other visualization modes, so users will likely be able to use it easily. However, screenshots of some supported visualizations modes are present in the current documentation. If this PR is merged, it may be desirable to display the map option as well. Interestingly the scatter chart is not included in screenshots in the documentation.
